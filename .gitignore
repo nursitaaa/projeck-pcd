@@ -1,0 +1,19 @@
+
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+.env
+.idea/
+.vscode/
+
+# Data hasil survei pribadi
+log_kepuasan.csv
+
+# Data wajah orang yang terdaftar
+wajah_terdaftar/
+
+# File sementara
+*.tmp
+.DS_Store
